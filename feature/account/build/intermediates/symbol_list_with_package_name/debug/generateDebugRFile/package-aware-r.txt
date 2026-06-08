@@ -1,6 +1,0 @@
-uz.batir.testproject.account
-drawable bg_avatar
-drawable ic_person
-id ivAvatar
-id tvAccountTitle
-layout fragment_account
