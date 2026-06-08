@@ -1,0 +1,27 @@
+uz.batir.testproject.login
+color btn_text_white
+color colorBackground
+color colorDivider
+color colorSecondary
+color green
+color white
+drawable bg_button_green
+drawable bg_button_ok
+drawable bg_button_vk
+drawable bg_input_field
+drawable ic_eye_off
+drawable ic_ok
+drawable ic_vk
+id btnLogin
+id btnOk
+id btnVk
+id divider
+id etEmail
+id etPassword
+id tvEmailLabel
+id tvForgotPassword
+id tvNoAccount
+id tvPasswordLabel
+id tvRegistration
+id tvTitle
+layout activity_login

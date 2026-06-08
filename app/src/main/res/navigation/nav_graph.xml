@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/homeFragment">
+
+    <fragment
+        android:id="@+id/homeFragment"
+        android:name="uz.batir.testproject.home.HomeFragment"
+        android:label="Главная" />
+
+    <fragment
+        android:id="@+id/favoritesFragment"
+        android:name="uz.batir.testproject.favorites.FavoritesFragment"
+        android:label="Избранное" />
+
+    <fragment
+        android:id="@+id/accountFragment"
+        android:name="uz.batir.testproject.account.AccountFragment"
+        android:label="Аккаунт" />
+
+</navigation>

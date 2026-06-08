@@ -1,0 +1,5 @@
+int drawable bg_avatar 0x0
+int drawable ic_person 0x0
+int id ivAvatar 0x0
+int id tvAccountTitle 0x0
+int layout fragment_account 0x0

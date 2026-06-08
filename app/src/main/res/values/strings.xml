@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">IT Курсы</string>
+
+    <string name="login_title">Вход</string>
+    <string name="login_email_label">Email</string>
+    <string name="login_email_hint">example@gmail.com</string>
+    <string name="login_password_label">Пароль</string>
+    <string name="login_password_hint">Введите пароль</string>
+    <string name="login_button">Вход</string>
+    <string name="login_no_account">Нет аккаунта? </string>
+    <string name="login_registration"> Регистрация</string>
+    <string name="login_forgot_password">Забыл пароль</string>
+
+    <string name="nav_home">Главная</string>
+    <string name="nav_favorites">Избранное</string>
+    <string name="nav_account">Аккаунт</string>
+
+    <string name="home_search_hint">Search courses…</string>
+    <string name="home_sort_button">По дате добавления</string>
+    <string name="home_more">Подробнее</string>
+    <string name="home_error">Ошибка загрузки</string>
+
+    <string name="favorites_title">Избранное</string>
+    <string name="favorites_empty">Нет избранных курсов</string>
+
+    <string name="account_title">Аккаунт</string>
+    <string name="account_stub">Раздел в разработке</string>
+</resources>

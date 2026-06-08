@@ -1,0 +1,8 @@
+R_DEF: Internal format may change without notice
+local
+drawable ic_bookmark_filled
+drawable ic_bookmark_outline
+id rvFavorites
+id tvEmpty
+id tvFavoritesTitle
+layout fragment_favorites
